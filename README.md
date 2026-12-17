@@ -32,9 +32,9 @@ flowchart LR
   Sub["Subscriber Wallet"] -->|Subscribe: Pay 10 ADA + Mint 100/222| V1["Vault UTxO (CIP-68 100 + ADA)"]
   Sub -->|Receives| U222["User Wallet (CIP-68 222 NFT)"]
   Sub -->|TopUp: Spend + Keep Datum/NFT| V2["Vault UTxO (+ADA)"]
-  V1 -->|Charge / Batch Collect (Withdraw-Zero O(N))| V3["Vault UTxO (periods+1, next_due')"]
+  V1 -->|"Charge / Batch Collect · Withdraw-Zero O(N)"| V3["Vault UTxO (periods+1, next_due')"]
   V1 -->|Withdraw-Zero| Prov["Provider Wallet (Total Fee)"]
-  V1 -->|Cancel + Burn 100 & 222| Sub
+  V1 -->|"Cancel + Burn 100 & 222"| Sub
 ```
 
 ### 4 Handler của Multi-Purpose Validator (`subscription_vault`)
