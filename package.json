@@ -1,0 +1,20 @@
+{
+  "name": "web3-subscription-vault",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web3 Subscription Vault - Cardano Preprod Plutus V3 CIP-68 Dynamic Membership & Recurring Pull-Payment",
+  "scripts": {
+    "setup": "cd offchain && npm ci && cd ../web && npm ci",
+    "onchain:check": "cd onchain && aiken check",
+    "onchain:build": "cd onchain && aiken build",
+    "offchain:test": "cd offchain && npm test",
+    "offchain:typecheck": "cd offchain && npm run typecheck",
+    "web:typecheck": "cd web && npm run typecheck",
+    "web:build": "cd web && npm run build",
+    "test:all": "npm run onchain:check && npm run offchain:test && npm run offchain:typecheck && npm run web:typecheck",
+    "build": "npm run onchain:check && npm run web:build",
+    "wallet:init": "cd offchain && npm run wallet:init",
+    "measure": "cd offchain && npm run measure",
+    "e2e": "cd offchain && npm run e2e"
+  }
+}

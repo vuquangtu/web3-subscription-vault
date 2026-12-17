@@ -1,0 +1,12 @@
+.env*
+!.env.example
+*.skey
+*.seed
+*.tsbuildinfo
+e2e-state.json
+node_modules/
+.next/
+build/
+*.log
+.DS_Store
+dist/
